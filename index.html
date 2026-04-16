@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Space | A Entrada Para O Metaverso</title>
+    <meta name="description" content="A maior e mais imersiva Arena VR de Rio Verde - GO. Venha conhecer a fronteira do entretenimento no Shopping Buriti.">
+    
+    <!-- Material Symbols for icons if needed -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script type="module" crossorigin src="/Virtual_Space/assets/index-DQ5haW0l.js"></script>
+  <link rel="stylesheet" crossorigin href="/Virtual_Space/assets/index-BozJJBly.css">
+</head>
+<body>
+    <!-- Background Patterns -->
+    <div class="bg-wrapper" style="position: absolute; inset: 0; overflow: hidden; z-index: -1; pointer-events: none;">
+        <div class="grid-overlay" style="position: absolute; inset: 0;"></div>
+        <div class="bg-ambient ambient-magenta" style="top: -10%; left: -10%;"></div>
+        <div class="bg-ambient ambient-cyan" style="bottom: -20%; right: -10%;"></div>
+    </div>
+
+    <!-- NavBar -->
+    <nav class="navbar glass-panel">
+        <div class="container flex justify-between items-center h-full">
+            <div class="logo">
+                <img src="/Virtual_Space/assets/Virtual%20Space%20v2-11-10-Cge0kZ74.svg" alt="Virtual Space Logo" class="brand-logo logo-desktop" />
+                <img src="/Virtual_Space/assets/Virtual%20Space%20simbol%202-12-13-DahyFM_d.svg" alt="Alan Head Logo" class="brand-logo logo-mobile" style="display: none;" />
+            </div>
+            <div class="nav-links flex gap-lg">
+                <a href="#arcade">O Arcade</a>
+                <a href="#arena">A Arena</a>
+                <a href="#localizacao">Localização</a>
+            </div>
+            <button class="btn btn-primary nav-btn">
+                <span class="desktop-text">Reservar Batalha</span>
+                <span class="mobile-text">Reservar</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="section hero">
+        <div class="container hero-container relative">
+            <div class="hero-content">
+                <div class="badge text-primary">A JORNADA COMEÇA AQUI</div>
+                <h1 class="hero-title">
+                    BEM VINDO AO <br>
+                    <span class="text-gradient">METAVERSO.</span>
+                </h1>
+                <p class="hero-subtitle">
+                    A primeira e mais avançada Arena de Realidade Virtual em Rio Verde. 
+                    Mova-se livremente, lute em equipe e sinta a adrenalina digital.
+                </p>
+                <div class="hero-actions flex gap-md mt-lg">
+                    <button class="btn btn-primary glow-primary">Explorar Jogos</button>
+                    <button class="btn btn-outline">Ver Trailer</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Alan Mascot -->
+                <img src="/Virtual_Space/assets/Alan-Virtual-Space-2d-15-BFtJEM73.svg" alt="Mascote Alan" class="mascot drop-shadow-magenta">
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section class="section countdown-section">
+        <div class="container">
+            <div class="glass-panel countdown-box flex justify-between items-center">
+                <div class="countdown-text">
+                    <h2 class="text-gradient">GRANDE INAUGURAÇÃO</h2>
+                    <p style="color: var(--color-text-dim);">Shopping Buriti Rio Verde - GO</p>
+                </div>
+                <div class="countdown-numbers flex gap-lg text-primary">
+                    <div class="time-block">
+                        <span class="num">04</span>
+                        <span class="label">Dias</span>
+                    </div>
+                    <span class="colon">:</span>
+                    <div class="time-block">
+                        <span class="num">12</span>
+                        <span class="label">Horas</span>
+                    </div>
+                    <span class="colon">:</span>
+                    <div class="time-block">
+                        <span class="num">45</span>
+                        <span class="label">Mins</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section / Gameplay -->
+    <section id="arena" class="section features">
+        <div class="container grid-2">
+            <!-- Arcade Card -->
+            <div class="feature-card glass-panel relative" style="overflow: hidden; background: var(--color-surface-light); border: 1px solid var(--color-primary);">
+                <span class="material-symbols-outlined icon text-primary">sports_esports</span>
+                <h3>THE ARCADE</h3>
+                <p>Mergulhe em uma biblioteca com mais de 50 títulos imersivos. Desde simuladores de ritmo até exploração espacial em 4k.</p>
+                <img src="/Virtual_Space/assets/vr_arena_gameplay-ndp-dsH3.png" alt="VR Gameplay Neon" class="feature-img">
+                <button class="btn btn-primary w-full mt-lg z-10 relative">Modo Solo</button>
+            </div>
+            
+            <!-- Arena Card -->
+            <div class="feature-card glass-panel relative" style="overflow: hidden; border-color: var(--color-secondary);">
+                <!-- Ambient magenta inner glow -->
+                <div class="bg-ambient ambient-magenta" style="top: 0; right: 0; width: 200px; height: 200px;"></div>
+                <span class="material-symbols-outlined icon text-secondary">swords</span>
+                <h3>THE ARENA</h3>
+                <p>Nossa arena Free-Roam. Sem fios. Liberdade total. Junte até 8 amigos para lutar pela sobrevivência em mapas exclusivos.</p>
+                <ul class="feature-list mt-md">
+                    <li><span class="material-symbols-outlined text-secondary">check</span> Movimentação de Corpo Inteiro</li>
+                    <li><span class="material-symbols-outlined text-secondary">check</span> Tracker de armas realistas</li>
+                    <li><span class="material-symbols-outlined text-secondary">check</span> Sistema Mestre Ranqueado</li>
+                </ul>
+                <button class="btn w-full mt-lg" style="background: var(--color-secondary); color: white;">Multiplayer PVP</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Bento -->
+    <section id="localizacao" class="section location">
+        <div class="container grid-2" style="grid-template-columns: 2fr 1fr;">
+            <div class="location-img-wrapper" style="border-radius: var(--radius-xl); overflow: hidden; height: 400px; position:relative;">
+                <img src="/Virtual_Space/assets/vr_location_exterior-Dl-Y1Z52.png" alt="Entrada Virtual Space" class="location-img" style="width: 100%; height: 100%; object-fit: cover;">
+                <div class="location-gradient" style="position: absolute; inset:0; background: linear-gradient(to top, var(--color-surface), transparent);"></div>
+                <div style="position: absolute; bottom: 2rem; left: 2rem; z-index: 2;">
+                    <h2 class="text-gradient">Shopping Buriti</h2>
+                    <p>Rio Verde - GO</p>
+                </div>
+            </div>
+            <div class="location-info glass-panel flex flex-col justify-center items-center text-center p-lg">
+                <span class="material-symbols-outlined text-primary mb-md" style="font-size: 3rem;">near_me</span>
+                <h3 class="mb-sm">Como nos encontrar</h3>
+                <p class="mt-md" style="color: var(--color-text-dim);">Estamos localizados perto do cinema. Venha se deslumbrar com a entrada mais chamativa do shopping.</p>
+                <button class="btn btn-outline mt-lg">Ver Rotas</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container flex flex-col items-center gap-md" style="text-align: center;">
+            <img src="/Virtual_Space/assets/Virtual%20Space%20h1-08-CVLWfAk9.svg" alt="Virtual Space H1" class="footer-logo">
+            <p class="copyright-text" style="color: rgba(248, 248, 248, 0.6);">&copy; 2026 Virtual Space. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- CSS Specifics for layout components without cluttering style.css base -->
+    <style>
+        .mt-md { margin-top: var(--space-md); }
+        .mt-lg { margin-top: var(--space-lg); }
+        .mb-sm { margin-bottom: var(--space-sm); }
+        .mb-md { margin-bottom: var(--space-md); }
+        .w-full { width: 100%; }
+        .p-lg { padding: var(--space-lg); }
+        .p-xl { padding: var(--space-xl); }
+        
+        /* Nav */
+        .navbar {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            height: 80px;
+            z-index: 100;
+            border-bottom: 1px solid var(--glass-border);
+            border-radius: 0;
+            background: rgba(255, 255, 255, 0.9); /* Restore visibility to navbar */
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+        }
+        .brand-logo { height: 40px; }
+        .mobile-text { display: none; }
+        .nav-links a {
+            font-weight: 600;
+            transition: color 0.3s;
+            text-transform: uppercase;
+            font-size: var(--font-size-small);
+            letter-spacing: 0.1em;
+        }
+        .nav-links a:hover { color: var(--color-primary); }
+
+        /* Hero */
+        .hero { min-height: 100vh; display: flex; align-items: center; padding-top: 80px; }
+        .hero-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+        }
+        .hero-title { font-size: var(--font-size-hero); margin-bottom: var(--space-md); }
+        .badge {
+            display: inline-block;
+            border: 1px solid var(--color-primary);
+            background: var(--color-primary-fade);
+            padding: 0.25rem 1rem;
+            border-radius: 50px;
+            font-size: var(--font-size-small);
+            font-weight: 700;
+            letter-spacing: 0.2em;
+            margin-bottom: var(--space-lg);
+        }
+        .mascot {
+            width: 100%; max-width: 600px;
+            transform: scale(1.1);
+            animation: float 6s ease-in-out infinite;
+        }
+        .drop-shadow-magenta { 
+            /* Stacking drop shadows to create a vibrant aura that isolates the white mascot from the white background */
+            filter: drop-shadow(0 0 25px rgba(0, 182, 186, 0.6)) drop-shadow(0 15px 35px rgba(252, 0, 205, 0.5)); 
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px) scale(1.1); }
+            50% { transform: translateY(-20px) scale(1.1); }
+            100% { transform: translateY(0px) scale(1.1); }
+        }
+
+        /* Countdown */
+        .countdown-box { padding: var(--space-xl); text-align: center; }
+        .time-block { display: flex; flex-direction: column; align-items: center; }
+        .time-block .num { font-size: var(--font-size-h2); font-weight: 700; }
+        .time-block .label { font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.2em; }
+        .colon { font-size: var(--font-size-h2); font-weight: 300; opacity: 0.5; }
+
+        /* Features */
+        .feature-card { padding: var(--space-xl); display: flex; flex-direction: column; height: 100%; z-index: 1; }
+        .feature-img { border-radius: var(--radius-md); margin-top: var(--space-lg); width: 100%; height: 250px; object-fit: cover; }
+        .icon { font-size: 2.5rem; margin-bottom: var(--space-md); }
+        .feature-card h3 { font-size: var(--font-size-h3); margin-bottom: var(--space-sm); }
+        .feature-list li { display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-sm); color: var(--color-text-dim);}
+
+        /* Footer */
+        .footer { padding: var(--space-lg); border-top: 1px solid var(--glass-border); margin-top: var(--space-xxl); background: #172B4E;}
+        .footer-logo { max-width: 250px; width: 100%; height: auto; }
+        
+        @media (max-width: 1024px) {
+            .nav-links { display: none; }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-container { grid-template-columns: 1fr; text-align: center; }
+            .hero-actions { flex-direction: column; width: 100%; gap: var(--space-sm); box-sizing: border-box; }
+            .hero-actions .btn { width: 100%; }
+            .countdown-box { flex-direction: column; gap: var(--space-md); }
+            .countdown-numbers { flex-wrap: wrap; justify-content: center; }
+            .location .grid-2 { grid-template-columns: 1fr !important; }
+            
+            /* Hero adjustments */
+            .hero { min-height: auto; padding-top: 130px; padding-bottom: 1rem; }
+            
+            /* Logo swapping */
+            .logo-desktop { display: none !important; }
+            .logo-mobile { display: block !important; height: 35px; }
+            
+            /* Navbar adjustments */
+            .navbar { width: 100%; overflow: hidden; padding-right: 0.5rem; }
+            .navbar .container { margin: 0; padding: 0 1rem; width: 100%; justify-content: space-between; }
+            .nav-btn { font-size: 0.70rem; padding: 0.5rem 1rem; border-radius: 50px; white-space: nowrap; margin: 0; }
+            .brand-logo { width: 35px; height: auto; }
+            .desktop-text { display: none; }
+            .mobile-text { display: inline; }
+            
+            /* Footer adjustments */
+            .footer-logo { max-width: 180px; }
+            .copyright-text { font-size: 0.65rem; letter-spacing: 0.05em; }
+            
+            /* Typography fixes */
+            .hero-title { word-break: break-word; }
+            
+            /* Hide Mascot */
+            .hero-visual { display: none; }
+        }
+    </style>
+    
+</body>
+</html>
